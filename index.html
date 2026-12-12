@@ -3,10 +3,31 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Santanu Chakraborty | Senior Procurement, Analytics & Business Excellence Leader">
-  <title>Santanu Chakraborty | Extended Resume</title>
+  <meta name="description" content="Santanu Chakraborty | Procurement, Supply Chain Analytics & Business Excellence Leader">
+  <title>Santanu Chakraborty | Professional Portfolio</title>
   <style>
-    :root{--ink:#17263a;--muted:#637285;--line:#e3e9ef;--blue:#245b85;--bg:#f8fafc;--proc:#166b63;--digital:#285caa;--excel:#8a5623}
+    :root{
+      --ink:#17263a;
+      --muted:#637285;
+      --line:#e3e9ef;
+      --blue:#245b85;
+      --bg:#f8fafc;
+
+      /* Procurement = Light Green */
+      --proc-ink:#155e47;
+      --proc-bg:#e7f6ef;
+      --proc-border:#c2e6d5;
+
+      /* Analytics & Digital = Grey */
+      --digital-ink:#374151;
+      --digital-bg:#eef1f4;
+      --digital-border:#d5dce3;
+
+      /* Excellence = Theme Light Blue */
+      --excel-ink:#1d4ed8;
+      --excel-bg:#eaf2fb;
+      --excel-border:#c9ddf5;
+    }
     *{box-sizing:border-box}
     html{scroll-behavior:smooth;scroll-padding-top:74px}
     body{margin:0;color:var(--ink);background:var(--bg);font:14px/1.55 system-ui,-apple-system,'Segoe UI',sans-serif}
@@ -25,7 +46,7 @@
     .eyebrow{font-size:10px;font-weight:850;text-transform:uppercase;letter-spacing:.15em;color:var(--blue)}
     h1{font-size:clamp(30px,4.6vw,52px);line-height:1.07;letter-spacing:-.055em;margin:9px 0}
     h1 span{color:var(--blue)}
-    .subtitle{font-size:15px;color:#4d6074;max-width:710px;margin:11px 0 14px}
+    .subtitle{font-size:15px;color:#4d6074;max-width:740px;margin:11px 0 14px}
     .pills{display:flex;flex-wrap:wrap;gap:8px}
     .pill{background:white;border:1px solid #dbe5ec;border-radius:4px;padding:5px 9px;font-size:11px;color:#516579;font-weight:650}
     .portrait{height:220px;width:205px;object-fit:cover;object-position:center 28%;border-radius:9px;border:4px solid white;box-shadow:0 8px 25px #15314b22}
@@ -39,16 +60,16 @@
     .ticker-group{display:flex;gap:10px;padding-right:10px;flex-shrink:0}
     .ticker-wrap:hover .ticker,.ticker-wrap:focus-within .ticker{animation-play-state:paused}
     .skill{white-space:nowrap;border-radius:4px;padding:4px 9px;font-size:11px;font-weight:750;border:1px solid}
-    .proc{color:var(--proc);background:#eaf7f3;border-color:#cce8df}
-    .digital{color:var(--digital);background:#ecf2fd;border-color:#d6e3f9}
-    .excel{color:var(--excel);background:#fcf3e8;border-color:#f0dec4}
+    .proc{color:var(--proc-ink);background:var(--proc-bg);border-color:var(--proc-border)}
+    .digital{color:var(--digital-ink);background:var(--digital-bg);border-color:var(--digital-border)}
+    .excel{color:var(--excel-ink);background:var(--excel-bg);border-color:var(--excel-border)}
     @keyframes marquee{to{transform:translateX(-50%)}}
     .legend{display:flex;gap:13px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin-top:9px}
     .legend b{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
     .section{padding:32px 0;border-bottom:1px solid var(--line)}
     .heading{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:15px}
     h2{font-size:24px;letter-spacing:-.04em;line-height:1.2;margin:4px 0}
-    .desc{color:var(--muted);margin:0;max-width:840px}
+    .desc{color:var(--muted);margin:0;max-width:860px}
     .cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
     .card{background:white;border:1px solid var(--line);border-radius:8px;padding:16px;min-width:0}
     .card h3{font-size:15px;letter-spacing:-.025em;line-height:1.35;margin:3px 0 7px}
@@ -85,7 +106,7 @@
     .role small{display:block;color:var(--blue);font-weight:700;font-size:11px}
     .role p{margin:3px 0 0;color:var(--muted);font-size:11px}
     .contact{background:#eaf2f8}
-    .contact-links{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:12px}
+    .contact-links{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:12px;align-items:center}
     .contact a{color:var(--blue);font-weight:750;text-decoration:none}
     .contact a:hover{text-decoration:underline}
     footer{padding:16px 0;color:#718093;font-size:11px}
@@ -114,6 +135,13 @@
       .ticker{animation:none}
       html{scroll-behavior:auto}
     }
+    @media print{
+      header,.cta,.filters,.ticker-wrap{display:none!important}
+      body{background:#fff}
+      .section,.hero{padding:16px 0;border:0}
+      .card,.project,.role{break-inside:avoid;box-shadow:none}
+      .project details[open] .body{display:block}
+    }
   </style>
 </head>
 <body>
@@ -137,10 +165,11 @@
         <div>
           <div class="eyebrow">Procurement · Analytics · Business Excellence</div>
           <h1>Procurement expertise.<br><span>Business impact.</span></h1>
-          <p class="subtitle">I connect strategic sourcing, consulting, analytics and digital transformation to optimize multi-billion-dollar spend portfolios and deliver measurable operational efficiency.</p>
+          <p class="subtitle">Procurement, supply chain analytics, and business excellence leader scaling multi-billion-dollar spend strategies, operating models, and decision-intelligence platforms across global enterprises.</p>
           <div class="pills">
-            <span class="pill">13+ years experience</span>
-            <span class="pill">~$3B+ spend managed</span>
+            <span class="pill">13+ Years Global Experience</span>
+            <span class="pill">~$3B+ Direct &amp; Category Spend</span>
+            <span class="pill">$14M+ Annualized Savings</span>
             <span class="pill">Hyderabad, India</span>
           </div>
           <div class="cta">
@@ -196,31 +225,31 @@
             <div class="eyebrow">Recruiter quick access</div>
             <h2>Documents &amp; credentials</h2>
           </div>
-          <span class="desc">Tailored resumes and executive one-pager · click to download</span>
+          <span class="desc">Role-aligned resumes and executive overview for hiring leaders and talent partners</span>
         </div>
         <div class="cards">
           <a class="card doc-card" href="assets/docs/Santanu_Resume_Procurement.docx" download>
             <span class="icon" aria-hidden="true">▤</span>
             <strong>Procurement Resume</strong>
-            <small>Strategic sourcing, category leadership &amp; global spend optimization</small>
+            <small>Global category strategy, strategic sourcing, TCO &amp; supplier governance</small>
             <span class="open">Download DOCX ↗</span>
           </a>
           <a class="card doc-card" href="assets/docs/Santanu_Resume_Digital.docx" download>
             <span class="icon" aria-hidden="true">▤</span>
             <strong>Digital &amp; Analytics Resume</strong>
-            <small>Supply chain analytics, data products &amp; workflow automation</small>
+            <small>Enterprise spend analytics, workflow automation &amp; AI-enabled decisioning</small>
             <span class="open">Download DOCX ↗</span>
           </a>
           <a class="card doc-card" href="assets/docs/Santanu_Resume_Excellence.docx" download>
             <span class="icon" aria-hidden="true">▤</span>
             <strong>Business Excellence Resume</strong>
-            <small>Process re-engineering, SOPs &amp; enterprise governance</small>
+            <small>Process re-engineering, operating rhythms, SOPs &amp; transformation governance</small>
             <span class="open">Download DOCX ↗</span>
           </a>
           <a class="card doc-card" href="assets/docs/Santanu%20Chakraborty_One%20Pager_26Mar.pptx" download>
             <span class="icon" aria-hidden="true">▣</span>
             <strong>Executive One-Pager</strong>
-            <small>Career snapshot, core competencies &amp; industries served</small>
+            <small>Leadership snapshot, core capabilities &amp; multi-industry track record</small>
             <span class="open">Download PPTX ↗</span>
           </a>
         </div>
@@ -232,14 +261,14 @@
         <div>
           <div class="eyebrow">01 / Profile</div>
           <h2>About me</h2>
-          <p class="desc">Senior Procurement, Supply Chain Analytics, and Business Excellence leader with 13+ years of experience across Sandoz, EY, PepsiCo, Deloitte, GEP, Infosys, and Genpact. Proven track record of translating complex manufacturing and supply chain workflows into scalable digital products and delivering multi-million-dollar bottom-line savings.</p>
+          <p class="desc">Enterprise procurement and analytics leader with 13+ years of experience across Sandoz, EY, PepsiCo, Deloitte, GEP, Infosys, and Genpact. I partner with C-suite and functional stakeholders to modernize source-to-pay and planning operations, lead cross-functional analytics and excellence teams, and convert complex spend and supply data into sustained margin and cycle-time gains.</p>
         </div>
         <div>
           <div class="eyebrow">Three pillars &amp; credentials</div>
           <div class="legend">
-            <span><b style="background:var(--proc)"></b>Procurement</span>
-            <span><b style="background:var(--digital)"></b>Analytics &amp; digital</span>
-            <span><b style="background:var(--excel)"></b>Business excellence</span>
+            <span><b style="background:var(--proc-ink)"></b>Procurement</span>
+            <span><b style="background:var(--digital-ink)"></b>Analytics &amp; digital</span>
+            <span><b style="background:var(--excel-ink)"></b>Business excellence</span>
           </div>
           <p class="desc" style="margin-top:12px">B.Tech (2011) · MBA (2013) · Lean Six Sigma Green Belt · Certified Scrum Master · Certified SAFe Agilist</p>
         </div>
@@ -264,91 +293,91 @@
         <div class="projects" id="project-grid">
           <article class="card project" data-type="digital">
             <details>
-              <summary><span class="category" style="color:var(--digital)">Analytics &amp; Digital</span><h3>Procurement Market Intelligence</h3><p>Connecting commodity indices, external market data, and should-cost models to category execution.</p></summary>
+              <summary><span class="category" style="color:var(--digital-ink)">Analytics &amp; Digital</span><h3>Procurement Market Intelligence</h3><p>Aligning commodity intelligence, should-cost models, and supplier risk signals with category negotiation strategy.</p></summary>
               <div class="body">
                 <p><strong>Challenge:</strong> Fragmented market intelligence across ~$3B+ in global direct spend.</p>
                 <p><strong>Approach:</strong> Integrated external data mining, supplier risk ratings, and cost drivers into Qlik, Power BI, and Alteryx.</p>
-                <p><strong>Outcome:</strong> Unlocked $14M+ in annual bottom-line savings through data-backed category strategies.</p>
+                <p><strong>Outcome:</strong> Enabled leadership to prioritize high-ROI sourcing moves across ~$3B+ direct spend, contributing to $14M+ in annual savings.</p>
               </div>
             </details>
           </article>
           <article class="card project" data-type="digital">
             <details>
-              <summary><span class="category" style="color:var(--digital)">Analytics &amp; Digital</span><h3>Workflow &amp; Governance Automation</h3><p>PowerApps and automated intake solutions accelerating cross-functional approvals and tracking.</p></summary>
+              <summary><span class="category" style="color:var(--digital-ink)">Analytics &amp; Digital</span><h3>Workflow &amp; Governance Automation</h3><p>Standardizing intake, approvals, and policy controls through PowerApps and automated workflows.</p></summary>
               <div class="body">
                 <p><strong>Challenge:</strong> Slow ad-hoc reporting turnaround and manual compliance tracking across global units.</p>
                 <p><strong>Approach:</strong> Architected custom PowerApps and Power Automate governance workflows with executive KPI tracking.</p>
-                <p><strong>Outcome:</strong> Reduced cross-functional turnaround times by 65% and strengthened internal controls.</p>
+                <p><strong>Outcome:</strong> Cut cross-functional turnaround time by 65% while strengthening auditability and stakeholder adoption.</p>
               </div>
             </details>
           </article>
           <article class="card project" data-type="digital">
             <details>
-              <summary><span class="category" style="color:var(--digital)">Analytics &amp; Digital</span><h3>Spend Classification &amp; Data Layer</h3><p>Automated taxonomy mapping and multi-ERP spend visibility across SAP, Ariba, and Alteryx.</p></summary>
+              <summary><span class="category" style="color:var(--digital-ink)">Analytics &amp; Digital</span><h3>Spend Classification &amp; Data Layer</h3><p>Unifying fragmented ERP and procurement data into a single decision-ready spend baseline.</p></summary>
               <div class="body">
                 <p><strong>Challenge:</strong> Inconsistent spend categorization and fragmented data across enterprise procurement systems.</p>
                 <p><strong>Approach:</strong> Built repeatable Alteryx and SQL pipelines combining supplier normalization and confidence scoring.</p>
-                <p><strong>Outcome:</strong> Established clean, audit-ready spend baselines for rapid opportunity assessment.</p>
+                <p><strong>Outcome:</strong> Replaced manual taxonomy cleanup with repeatable Alteryx and SQL pipelines trusted by category and finance leads.</p>
               </div>
             </details>
           </article>
           <article class="card project" data-type="proc">
             <details>
-              <summary><span class="category" style="color:var(--proc)">Procurement</span><h3>Global Category Transformation</h3><p>End-to-end category strategy, RFx execution, and commercial negotiation across $1.0B+ spend.</p></summary>
+              <summary><span class="category" style="color:var(--proc-ink)">Procurement</span><h3>Global Category Transformation</h3><p>Leading end-to-end category strategy, RFx events, and commercial negotiations across ~$1.0B spend.</p></summary>
               <div class="body">
                 <p><strong>Challenge:</strong> Complex multi-industry spend across Logistics, Automotive, FMCG, IT, and Telecom.</p>
                 <p><strong>Approach:</strong> Led spend diagnostics, TCO modeling, SOW structuring, competitive RFI/RFPs, and direct negotiations.</p>
-                <p><strong>Outcome:</strong> Delivered ~10% sustainable cost optimization across a ~$1.0B portfolio at Deloitte.</p>
+                <p><strong>Outcome:</strong> Delivered ~10% sustainable cost optimization across Logistics, Automotive, FMCG, IT, and Telecom.</p>
               </div>
             </details>
           </article>
           <article class="card project" data-type="proc">
             <details>
-              <summary><span class="category" style="color:var(--proc)">Procurement</span><h3>Supply Chain &amp; Inventory Optimization</h3><p>TCO modeling, demand planning, and FMEA risk frameworks across $1.5B client portfolios.</p></summary>
+              <summary><span class="category" style="color:var(--proc-ink)">Procurement</span><h3>Supply Chain &amp; Inventory Optimization</h3><p>Balancing working capital, service levels, and supply risk across ~$1.5B client portfolios.</p></summary>
               <div class="body">
                 <p><strong>Challenge:</strong> High inventory carrying costs and supply continuity risks across Pharma, Energy, and Telecom.</p>
                 <p><strong>Approach:</strong> Built category negotiation playbooks, FMEA risk assessments, and optimized inventory policies.</p>
-                <p><strong>Outcome:</strong> Achieved ~7% sustained cost reduction and a 22% reduction in operational lead times at EY.</p>
+                <p><strong>Outcome:</strong> Achieved ~7% sustained cost reduction and a 22% lead-time improvement across Pharma, Energy, and Telecom.</p>
               </div>
             </details>
           </article>
           <article class="card project" data-type="proc">
             <details>
-              <summary><span class="category" style="color:var(--proc)">Procurement</span><h3>E-Procurement &amp; Spend Governance</h3><p>Smart by GEP implementation, maverick spend mitigation, and payment term harmonization.</p></summary>
+              <summary><span class="category" style="color:var(--proc-ink)">Procurement</span><h3>E-Procurement &amp; Spend Governance</h3><p>Driving platform adoption, payment-term discipline, and maverick-spend controls.</p></summary>
               <div class="body">
                 <p><strong>Challenge:</strong> Value leakage through maverick spend, non-standard payment terms, and manual approvals.</p>
                 <p><strong>Approach:</strong> Led end-to-end Smart by GEP rollouts, approval matrix redesign, and low-cost country sourcing analysis.</p>
-                <p><strong>Outcome:</strong> Tightened spend compliance and captured immediate working-capital and price-variance savings.</p>
+                <p><strong>Outcome:</strong> Built scalable approval and governance guardrails across enterprise rollouts with a 6-person team.</p>
               </div>
             </details>
           </article>
           <article class="card project" data-type="excel">
             <details>
-              <summary><span class="category" style="color:var(--excel)">Excellence</span><h3>Enterprise Business Process Re-engineering</h3><p>Multi-departmental SOP standardization, root-cause analysis, and Lean Six Sigma governance.</p></summary>
+              <summary><span class="category" style="color:var(--excel-ink)">Excellence</span><h3>Enterprise Business Process Re-engineering</h3><p>Standardizing multi-unit SOPs, root-cause diagnostics, and Lean Six Sigma operating discipline.</p></summary>
               <div class="body">
                 <p><strong>Challenge:</strong> Process bottlenecks and inconsistent operational execution across global business units.</p>
                 <p><strong>Approach:</strong> Deployed structured Lean Six Sigma RCA toolkits and standardized SOPs across procurement and finance.</p>
-                <p><strong>Outcome:</strong> Eliminated recurring bottlenecks and drove measurable annual efficiency gains.</p>
+                <p><strong>Outcome:</strong> Removed recurring operational bottlenecks and created repeatable governance across global teams.</p>
               </div>
             </details>
           </article>
           <article class="card project" data-type="excel">
             <details>
-              <summary><span class="category" style="color:var(--excel)">Excellence</span><h3>Commercial &amp; Demand Planning Redesign</h3><p>Automated forecasting models and executive KPI frameworks for a ~$300M commercial portfolio.</p></summary>
+              <summary><span class="category" style="color:var(--excel-ink)">Excellence</span><h3>Commercial &amp; Demand Planning Redesign</h3><p>Re-engineering forecasting cadences and executive KPIs across a ~$300M commercial portfolio.</p></summary>
               <div class="body">
                 <p><strong>Challenge:</strong> High manual reporting effort and inter-departmental friction across Sales, Finance, and Supply Chain.</p>
                 <p><strong>Approach:</strong> Re-engineered legacy demand planning workflows using SAP operational data and automated dashboards.</p>
-                <p><strong>Outcome:</strong> Boosted forecast accuracy to 85%–90% while cutting manual reporting effort by 50% at PepsiCo.</p>
+                <p><strong>Outcome:</strong> Raised forecast accuracy to 85%–90% and cut manual reporting effort by 50% across Sales, Finance, and Supply Chain.</p>
               </div>
             </details>
           </article>
           <article class="card project" data-type="excel">
             <details>
-              <summary><span class="category" style="color:var(--excel)">Excellence</span><h3>PMO &amp; Transformation Governance</h3><p>RACI matrices, RAID logs, and SLA compliance frameworks for large-scale global transitions.</p></summary>
+              <summary><span class="category" style="color:var(--excel-ink)">Excellence</span><h3>PMO &amp; Transformation Governance</h3><p>Structuring RACI ownership, RAID escalation, and SLA tracking for complex global transitions.</p></summary>
               <div class="body">
                 <p><strong>Challenge:</strong> Delivery risks and unclear accountability during multi-stakeholder enterprise transitions.</p>
                 <p><strong>Approach:</strong> Established PMO transition governance, RACI matrices, RAID logs, and executive risk monitoring.</p>
-                <p><strong>Outcome:</strong> Delivered 100% governance alignment, seamless go-live stabilization, and strict SLA adherence.</p>
+                <p><strong>Outcome:</strong> Kept multi-stakeholder programs on track through go-live stabilization with clear executive visibility.</p>
               </div>
             </details>
           </article>
@@ -361,10 +390,10 @@
         <div class="eyebrow">03 / Business outcomes</div>
         <h2>Key impact &amp; results</h2>
         <div class="metrics">
-          <div class="card metric"><strong>$14M+</strong><span>Annual bottom-line operational savings at Sandoz</span></div>
-          <div class="card metric"><strong>65%</strong><span>Faster cross-functional workflow turnaround time</span></div>
-          <div class="card metric"><strong>85–90%</strong><span>Commercial demand forecast accuracy at PepsiCo</span></div>
-          <div class="card metric"><strong>7–10%</strong><span>Sustained cost optimization across $2.5B+ consulting spend</span></div>
+          <div class="card metric"><strong>$14M+</strong><span>Annualized operational savings unlocked at Sandoz (~$3B+ direct spend)</span></div>
+          <div class="card metric"><strong>65%</strong><span>Faster cross-functional turnaround via workflow automation &amp; governance</span></div>
+          <div class="card metric"><strong>85–90%</strong><span>Demand forecast accuracy across ~$300M commercial portfolio</span></div>
+          <div class="card metric"><strong>7–10%</strong><span>Sustained cost reduction across ~$2.5B+ EY &amp; Deloitte engagements</span></div>
         </div>
       </div>
     </section>
@@ -374,12 +403,12 @@
         <div class="eyebrow">04 / Career</div>
         <h2>Experience</h2>
         <div class="timeline">
-          <div class="role"><strong>Sandoz · Procurement Analytics Manager</strong><small>Feb 2024 – Present</small><p>Leading an 8+ member analytics &amp; excellence team across ~$3B+ direct spend, unlocking $14M+ annual savings.</p></div>
-          <div class="role"><strong>EY · Senior Supply Chain Consultant</strong><small>Jan 2022 – Feb 2024</small><p>Directed $1.5B supply chain &amp; sourcing transformations across Pharma, Energy, and Telecom (~7% cost savings).</p></div>
-          <div class="role"><strong>PepsiCo · Associate Manager</strong><small>Apr 2020 – Jan 2022</small><p>Managed ~$300M trade promotion &amp; supply chain planning, lifting forecast accuracy to 85%–90%.</p></div>
-          <div class="role"><strong>Deloitte Consulting · Business Analyst</strong><small>Feb 2019 – Apr 2020</small><p>Orchestrated ~$1.0B global category transformations across Logistics, Automotive, and FMCG (~10% savings).</p></div>
-          <div class="role"><strong>GEP Worldwide · Senior Spend Analyst</strong><small>May 2017 – Feb 2019</small><p>Led Smart by GEP e-procurement implementations and spend analytics with a 6-member cross-functional team.</p></div>
-          <div class="role"><strong>Infosys &amp; Genpact · Sourcing Buyer</strong><small>Jun 2013 – Apr 2017</small><p>Executed global source-to-pay operations, SAP MM &amp; Oracle procurement, and Excel macro automation.</p></div>
+          <div class="role"><strong>Sandoz · Procurement Analytics Manager</strong><small>Feb 2024 – Present</small><p>Lead an 8+ specialist analytics and excellence team across ~$3B+ direct spend; drove SOP standardization, workflow automation (-65% turnaround), and $14M+ annual savings.</p></div>
+          <div class="role"><strong>EY · Senior Supply Chain Consultant</strong><small>Jan 2022 – Feb 2024</small><p>Directed supply chain, TCO, and inventory optimization across ~$1.5B Pharma, Energy, and Telecom portfolios (~7% cost savings, -22% lead time).</p></div>
+          <div class="role"><strong>PepsiCo · Associate Manager</strong><small>Apr 2020 – Jan 2022</small><p>Owned forecasting and planning analytics for a ~$300M commercial portfolio; lifted forecast accuracy to 85%–90% and halved manual reporting.</p></div>
+          <div class="role"><strong>Deloitte Consulting · Business Analyst</strong><small>Feb 2019 – Apr 2020</small><p>Led strategic sourcing, RFx execution, and negotiations on a ~$1.0B multi-industry spend portfolio (~10% sustainable cost optimization).</p></div>
+          <div class="role"><strong>GEP Worldwide · Senior Spend Analyst</strong><small>May 2017 – Feb 2019</small><p>Spearheaded Smart by GEP implementations, spend analytics, and cost-leakage initiatives with a 6-member cross-functional team.</p></div>
+          <div class="role"><strong>Infosys &amp; Genpact · Sourcing Buyer</strong><small>Jun 2013 – Apr 2017</small><p>Managed end-to-end source-to-pay execution, SAP MM / Oracle workflows, SOPs, and Excel macro automation.</p></div>
         </div>
       </div>
     </section>
@@ -388,7 +417,7 @@
       <div class="container">
         <div class="eyebrow">05 / Contact</div>
         <h2>Let's connect</h2>
-        <p class="desc">Available for leadership opportunities in Procurement, Supply Chain Analytics, Data &amp; AI Products, and Business Excellence.</p>
+        <p class="desc">Open to senior leadership roles in Procurement, Category Strategy, Supply Chain &amp; AI Analytics, and Business Excellence. Direct reach for recruiters and executive search partners:</p>
         <div class="contact-links">
           <a href="mailto:shaan.ibspune@gmail.com">Email: shaan.ibspune@gmail.com ↗</a>
           <a href="tel:+919021360328">Phone: +91 90213 60328 ↗</a>
@@ -422,3 +451,4 @@
   </script>
 </body>
 </html>
+```[cite: 1, 3, 4, 5, 8, 9, 10, 11]
